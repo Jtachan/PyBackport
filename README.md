@@ -19,6 +19,15 @@ class Animal(enum.StrEnum):
     CAT = "cat"
 ```
 
+To read TOML on any supported Python version, import `tomllib` from `py_back`.
+On Python versions before 3.11, installation includes Tomli automatically.
+
+```python
+from py_back import tomllib
+
+settings = tomllib.loads("port = 8000")
+```
+
 ## Setup
 
 Install the package via pip.
