@@ -19,9 +19,9 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
 ]
 
-#[project.dependencies]
-## Add the dependency with a conditional marker
-#tomli = { version = "*", python = "<3.11" }
+dependencies = [
+    "tomli>=2.0.1; python_version < '3.11'",
+]
 
 [build-system]
 requires = ["setuptools"]
